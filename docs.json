@@ -14,7 +14,19 @@
         "group": "Getting Started",
         "pages": [
           "index",
-          "quickstart"
+          "quickstart",
+          {
+            "group": "ducklingOS",
+            "pages": [
+              "quickstart-2",
+              {
+                "group": "de",
+                "pages": [
+                  "untitled-page"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
